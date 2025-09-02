@@ -137,5 +137,14 @@ public class Main {
         }
         System.out.println("Победитель соревнований набрал " + sum);
     }*/
+        // Шахматная доска
+        int N = sc.nextInt();
+        int M = sc.nextInt();
+        for (int i = 1; i <= N ; i++) {
+            for (int j = 0; j <= M; j++) {
+                System.out.print((i + j) % 2 == 0 ? '#' : '.');
+            }
+            System.out.println(" ");
     }
+}
 }
